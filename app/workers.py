@@ -15,7 +15,7 @@ _MODEL_CACHE: Dict[str, object] = {}
 
 
 # --------------------------------------------------------------------------- #
-#  Transcription (faster-whisper, same recipe as the faceless-yt project)
+#  Transcription (faster-whisper with word-level timestamps)
 # --------------------------------------------------------------------------- #
 
 class TranscribeWorker(QThread):

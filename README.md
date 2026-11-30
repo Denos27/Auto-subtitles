@@ -1,9 +1,8 @@
 # Auto-Subtitles
 
 Generate **dynamic TikTok / Shorts-style subtitles** from a video: drop the
-video into the window, Whisper transcribes it (same engine as your
-`faceless-yt` project: faster-whisper), and the words appear on screen exactly
-when they are spoken. You can correct the transcription by hand like in
+video into the window, faster-whisper transcribes it, and the words appear on
+screen exactly when they are spoken. You can correct the transcription by hand like in
 CapCut, then export a subtitled MP4, SRT or ASS file.
 
 ## Launch
@@ -14,8 +13,8 @@ installs PySide6 + faster-whisper, a few minutes; afterwards it is instant).
 Requirements: **ffmpeg / ffprobe on your PATH** (already the case on your
 machine) and an internet connection for the first Whisper model download.
 
-> Tip: if a `tiny` model was already used in `faceless-yt`, the HuggingFace
-> caches are shared — no need to download it again.
+> Whisper models are cached locally by HuggingFace after the first download,
+> so later runs reuse them.
 
 ## Interface language
 
